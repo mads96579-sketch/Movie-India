@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="MOVIE INDIA — Discover popular, trending and upcoming movies.">
+  <meta name="theme-color" content="#090909">
+  <title>MOVIE INDIA — Discover Movies</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Movie India home"><span>MOVIE</span> INDIA<span class="dot">.</span></a>
+    <nav><a href="#trending">Trending</a><a href="#popular">Popular</a><a href="#upcoming">Upcoming</a></nav>
+    <button id="refreshBtn" class="refresh" type="button" title="Refresh movie listings">↻ <span>Refresh</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR MOVIE DISCOVERY DESTINATION</p>
+        <h1>Find your next<br><em>favourite movie.</em></h1>
+        <p class="sub">Explore popular, trending and upcoming movies in one place.</p>
+        <label class="search-wrap">
+          <span aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="Search movies..." autocomplete="off">
+        </label>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orb"></div><div class="hero-word">CINEMA<br>AWAITS</div></div>
+    </section>
+
+    <section class="status-row">
+      <p id="status" role="status">Loading movie collections…</p>
+      <p id="updatedAt"></p>
+    </section>
+
+    <section id="searchSection" class="movie-section hidden">
+      <div class="section-heading"><div><p class="eyebrow">RESULTS</p><h2>Search results</h2></div></div>
+      <div id="searchGrid" class="movie-grid"></div>
+    </section>
+
+    <section id="trending" class="movie-section">
+      <div class="section-heading"><div><p class="eyebrow">WHAT'S HOT</p><h2>Trending now</h2></div><span class="section-note">Updated automatically</span></div>
+      <div id="trendingGrid" class="movie-grid"></div>
+    </section>
+    <section id="popular" class="movie-section">
+      <div class="section-heading"><div><p class="eyebrow">FAN FAVOURITES</p><h2>Popular movies</h2></div></div>
+      <div id="popularGrid" class="movie-grid"></div>
+    </section>
+    <section id="upcoming" class="movie-section">
+      <div class="section-heading"><div><p class="eyebrow">COMING SOON</p><h2>Upcoming movies</h2></div></div>
+      <div id="upcomingGrid" class="movie-grid"></div>
+    </section>
+    <section class="notice">
+      <strong>About movie information</strong>
+      <p>Movie titles, posters, release dates and descriptions are provided by TMDB. MOVIE INDIA is an independent movie-discovery website and is not affiliated with TMDB. It does not host movie files.</p>
+    </section>
+  </main>
+
+  <dialog id="movieDialog" class="movie-dialog">
+    <button id="closeDialog" class="close" aria-label="Close">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+
+  <footer><a class="brand small" href="./"><span>MOVIE</span> INDIA<span class="dot">.</span></a><p>Discover cinema. Find something great to watch.</p><small>Movie data and images: TMDB.</small></footer>
+  <script src="app.js"></script>
+</body>
+</html>
